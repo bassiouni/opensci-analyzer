@@ -16,3 +16,22 @@ Clone the repository and install the required dependencies:
 git clone [https://github.com/YOUR-USERNAME/opensci-analyzer.git](https://github.com/YOUR-USERNAME/opensci-analyzer.git)
 cd opensci-analyzer
 pip install -r requirements.txt
+```
+
+## 💻 Usage
+
+Run the analyzer on the included sample dataset:
+
+```bash
+python analyzer.py sample_data.csv --x temperature_c --y reaction_rate
+```
+
+### Output
+- Prints a full statistical summary and Pearson correlation results in the terminal.
+- Saves a high-resolution plot (`analysis_plot.png`) in your working directory.
+
+## 🤝 Contributing
+Contributions, issues, and feature requests are welcome! Feel free to open an issue or submit a pull request to help improve open-science tooling.
+
+## 📄 License
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
