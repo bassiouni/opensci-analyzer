@@ -12,11 +12,7 @@
 
 Clone the repository and install the required dependencies:
 
-```bash
-git clone [https://github.com/YOUR-USERNAME/opensci-analyzer.git](https://github.com/YOUR-USERNAME/opensci-analyzer.git)
-cd opensci-analyzer
-pip install -r requirements.txt
-```
+git clone https://github.com/bassiouni/opensci-analyzer.git
 
 ## 💻 Usage
 
